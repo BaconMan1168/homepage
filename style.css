@@ -6,12 +6,24 @@
     box-sizing: border-box;
 }
 
-header{
+header{ 
     background-color: #a8dadc;
     position: relative;
     min-height:400px;
 }
 
+footer {
+    background-color: #457b9d;
+    position:relative;
+    min-height:400px;
+    padding-top:200px;
+}
+
+
+
+
+
+/* header wave divider */
 .custom-shape-divider-bottom-1754460624 {
     position: absolute;
     bottom: 0;
@@ -30,5 +42,26 @@ header{
 }
 
 .custom-shape-divider-bottom-1754460624 .shape-fill {
+    fill: #FFFFFF;
+}
+
+/* footer wave divider */
+.custom-shape-divider-top-1754461910 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-top-1754461910 svg {
+    position: relative;
+    display: block;
+    width: calc(150% + 1.3px);
+    height: 215px;
+}
+
+.custom-shape-divider-top-1754461910 .shape-fill {
     fill: #FFFFFF;
 }
