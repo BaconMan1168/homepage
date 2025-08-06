@@ -14,7 +14,7 @@ header{
     background-color: #a8dadc;
     position: relative;
     min-height:650px;
-    font-family: "Merriweather";
+    font-family: "Merriweather", sans-serif;
 
     display:flex;
     justify-content: center;
@@ -53,9 +53,62 @@ header{
     font-size:35px;
 }
 
-.header-icon-container i:nth-child(2){
+.header-icon-container i:nth-child(2) {
     margin-left:10px;
     margin-right:10px;
+}
+
+main {
+    padding:30px;
+    font-family: "Libertinus Sans", sans-serif;
+}
+
+.grid-container {
+    margin-top:16px;
+    display: grid;
+    grid-gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)) ;
+}
+
+.grid-group {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.project-pic {
+    padding: 0 20px 0 20px;
+    height:250px;
+    font-size: 2em;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-group:nth-child(odd) .project-pic {
+    background-color: #219ebc;
+}
+
+.grid-group:nth-child(even) .project-pic {
+    background-color: #1d3557;
+}
+
+.project-desc {
+    padding:20px;
+}
+
+.project-desc h2 {
+    margin-bottom:8px;
+}
+
+.project-icons {
+    padding:8px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.project-icons i {
+    font-size:20px;
 }
 
 
