@@ -7,13 +7,28 @@
 }
 
 
+@media (width <= 600px){
+    header{ 
+    padding:30px;
+    background-color: #a8dadc;
+    position: relative;
+    height:1050px;
+    font-family: "Merriweather", sans-serif;
 
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+
+    }
+}
 
 header{ 
     padding:30px;
     background-color: #a8dadc;
     position: relative;
-    min-height:650px;
+    min-height:750px;
     font-family: "Merriweather", sans-serif;
 
     display:flex;
@@ -42,7 +57,11 @@ header{
 }
 
 .about-me {
-    max-width:500px;
+    width:500px;
+}
+
+.about-me-para {
+    min-width:225px;
 }
 
 .about-me > * {
