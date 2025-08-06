@@ -6,17 +6,65 @@
     box-sizing: border-box;
 }
 
+
+
+
 header{ 
+    padding:30px;
     background-color: #a8dadc;
     position: relative;
-    min-height:400px;
+    min-height:650px;
+    font-family: "Merriweather";
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+
 }
+
+.img-container {
+    background-image: url(imgs/real-cat.jpg);
+    height:499px;
+    width:270px;
+    background-size:cover;
+    position:relative;
+    flex-shrink:0;
+}
+
+.name {
+    position:absolute;
+    bottom:0;
+    right:0;
+    color:white;
+    font-size:2rem;
+    padding:8px;
+}
+
+.about-me {
+    max-width:500px;
+}
+
+.about-me > * {
+    margin:20px;
+}
+
+.header-icon-container i {
+    font-size:35px;
+}
+
+.header-icon-container i:nth-child(2){
+    margin-left:10px;
+    margin-right:10px;
+}
+
 
 footer {
     background-color: #457b9d;
     position:relative;
     min-height:400px;
     padding-top:200px;
+
 }
 
 
