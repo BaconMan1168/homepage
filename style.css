@@ -7,12 +7,13 @@
 }
 
 
-@media (width <= 600px){
-    header{ 
+@media (width <= 700px){
+    header { 
     padding:30px;
     background-color: #a8dadc;
     position: relative;
     height:1050px;
+    width:100vw;
     font-family: "Merriweather", sans-serif;
 
     display:flex;
@@ -22,10 +23,29 @@
     gap:20px;
 
     }
+
+    footer {
+    background-color: #457b9d;
+    position:relative;
+    min-height:400px;
+    width:100vw;
+    padding: 200px 30px 100px 30px;
+
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    color:#fff;
+    font-family: "Merriweather", sans-serif;
+    
+    }
+
 }
 
 header{ 
     padding:30px;
+    width:100vw;
     background-color: #a8dadc;
     position: relative;
     min-height:750px;
@@ -135,8 +155,8 @@ footer {
     background-color: #457b9d;
     position:relative;
     min-height:400px;
-    padding-top:200px;
-    padding-bottom: 100px;
+    padding: 200px 30px 100px 30px;
+    width:100vw;
 
     display:flex;
     justify-content: center;
@@ -177,6 +197,7 @@ footer {
     width: 450px;
     height: 367px;
     background-size:cover;
+    flex-shrink:0;
 }
 
 
