@@ -23,7 +23,7 @@ header{
 
 }
 
-.img-container {
+.header-img-container {
     background-image: url(imgs/real-cat.jpg);
     height:499px;
     width:270px;
@@ -117,7 +117,47 @@ footer {
     position:relative;
     min-height:400px;
     padding-top:200px;
+    padding-bottom: 100px;
 
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    color:#fff;
+    font-family: "Merriweather", sans-serif;
+    
+}
+
+.left-footer-elements {
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.left-footer-elements h1 {
+    margin-bottom: 5px;
+}
+
+.icon-pair {
+    display:flex;
+    align-items: center;
+    gap:8px;
+}
+
+.icon-pair img {
+    width:20px;
+    height:auto;
+}
+
+.footer-icon-container i {
+    font-size:35px;
+}
+
+.footer-img-container {
+    background-image: url(imgs/square-cat.jpg);
+    width: 450px;
+    height: 367px;
+    background-size:cover;
 }
 
 
